@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Generated report (default output)
+report.html
+*-report.html
+
+# Playwright browser binaries / artifacts
+test-results/
+playwright-report/
+.playwright/
+
+# Logs & OS cruft
+*.log
+.DS_Store

@@ -1,0 +1,19 @@
+{
+  "name": "site-crawler",
+  "version": "1.0.0",
+  "description": "Crawl sites from a seed list and report broken links (404/500/timeouts) as HTML.",
+  "type": "module",
+  "bin": {
+    "site-crawler": "./crawler.js"
+  },
+  "scripts": {
+    "crawl": "node crawler.js",
+    "postinstall": "playwright install chromium"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
